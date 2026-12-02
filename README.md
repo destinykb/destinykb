@@ -1,8 +1,5 @@
 # Hi, I'm Destiny!
 
-Senior Data Science major at Barnard College interested in data visualization, music, and the visual arts.
-
-
 ---
 
 ### Languages & Technologies
