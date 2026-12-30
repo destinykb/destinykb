@@ -28,6 +28,9 @@
 
 ### Projects
 
+**[B-Store Schedule App](https://github.com/destinykb/bstore-scheduling)**
+*Python and Streamlit web application built to replace a manual scheduling workflow for a campus store team.*
+
 **[Find-A-Concert Database Application](https://github.com/destinykb/Databases-Project)**  
 *PostgreSQL relational schema connected to a Flask backend powering event querying and simulated checkout logic.*
   
